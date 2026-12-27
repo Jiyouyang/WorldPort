@@ -1,0 +1,15 @@
+<div id="studio" hidden>
+<style>
+#studio{font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#163d39;margin:auto;max-width:890px}#studio button{border:0;color:white;background:#086757;border-radius:13px;padding:14px 10px;font:600 15px sans-serif;cursor:pointer;width:auto;margin:0}#studio button:disabled{opacity:.5}#studio .soft{color:#176658;background:#dcece5}#studio h2{font-size:26px;margin:9px 0 18px}#studio .line{display:flex;gap:8px;align-items:center}#studio canvas{width:100%;height:min(50vh,570px);display:block;touch-action:none;background:linear-gradient(#cae3e4,#eff6ef);border-radius:18px;margin:14px 0 10px}#studio p{font-size:14px;line-height:1.6;overflow-wrap:anywhere;margin:12px 0;color:#40615c}#studio input[type=range]{width:100%;flex:1;accent-color:#0a7360}#studio [hidden]{display:none}
+</style>
+<div class="line"><b style="letter-spacing:2px;font-size:12px;flex:1">WORLD PORT　/　3D</b><button class="soft" id="leave">返回</button></div>
+<h2>建筑转换与世界预览</h2>
+<input id="source" hidden type="file">
+<div class="line"><button style="flex:1" id="selectBuild">导入建筑</button><button class="soft" style="flex:1" id="selectWorld">预览 .mcworld</button></div>
+<p id="summary">支持 JSON（chunkedBlocks）、SCHEMATIC、MCSTRUCTURE、SCHEM 和 BDX。</p>
+<canvas id="scene"></canvas>
+<div class="line"><span>缩放</span><input id="magnify" type="range" min="50" max="600" value="100"><button class="soft" id="resetView">复位</button></div>
+<p>拖动旋转和俯仰，双指平移。显示出生点附近 31 × 31 区块的地表，颜色近似。预览解压上限 320 MiB。</p>
+<button id="exportBuild" style="width:100%" disabled>导出 .mcworld</button>
+<p>生成 1.21.130 创造世界，保留建筑外形。部分材质、方向会简化，命令方块替换为彩色方块，不迁移实体、容器内容和脚本。</p>
+</div>
